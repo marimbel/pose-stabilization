@@ -5,6 +5,10 @@ Marianna Belmares, CS663 Computer Vision, Fall 2026
 
 A static HTML/CSS/JS tutorial site for GitHub Pages. It needs no build step.
 
+**Live site:** <https://marimbel.github.io/pose-stabilization/>
+
+This tutorial used to live at the root of `marimbel.github.io`; it moved here in December 2026 with its full history.
+
 ## Publish on GitHub Pages
 
 1. Create a public repo (for example `pose-stabilization-tutorial`) and put the contents of this folder at the repo root. `index.html` must be at the top level.
